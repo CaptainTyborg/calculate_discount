@@ -1,0 +1,20 @@
+# Discount Calculator 🏷️
+
+This project is a simple Python program that calculates the final price of an item after applying a discount.  
+If the discount is **20% or higher**, the discount is applied. Otherwise, the original price is returned.  
+
+---
+
+## 📌 Features
+- Takes user input for the original price and discount percentage.
+- Applies discount only if it is **≥ 20%**.
+- Displays the final price with clear messages.
+
+---
+
+## 🚀 How to Run
+1. Make sure you have Python installed (Python 3 recommended).
+2. Save the code in a file named `discount_calculator.py`.
+3. Run the program:
+   ```bash
+   python discount_calculator.py
